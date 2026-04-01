@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyVox Support</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fbf6ef;
+      --surface: rgba(255, 255, 255, 0.9);
+      --text: #1e2a2a;
+      --muted: #5c6d6d;
+      --accent: #ef6b4a;
+      --border: rgba(30, 42, 42, 0.1);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top right, rgba(239, 107, 74, 0.16), transparent 26%),
+        radial-gradient(circle at bottom left, rgba(23, 139, 122, 0.12), transparent 30%),
+        var(--bg);
+    }
+
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      margin-bottom: 18px;
+      box-shadow: 0 18px 40px rgba(30, 42, 42, 0.08);
+      backdrop-filter: blur(14px);
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+    }
+
+    p, li {
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(239, 107, 74, 0.12);
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .note {
+      border-left: 4px solid var(--accent);
+      padding-left: 14px;
+      margin-top: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="panel">
+      <span class="tag">MyVox Support</span>
+      <h1>Support for hosts and participants</h1>
+      <p>
+        MyVox is designed for fast nearby participation. Hosts can start a room, launch a live poll, and manage simple moderation. People nearby can usually just tap the room to join, and an optional code helps only when several nearby rooms appear. Participants can vote once per poll and send positive reactions to the room-wide Vibe Meter.
+      </p>
+      <p>
+        Support contact: <a href="mailto:myvox@totalaldo.com">myvox@totalaldo.com</a><br>
+        Response target: within 3 business days
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Quick help</h2>
+      <h3>Hosts</h3>
+      <ul>
+        <li>Keep MyVox open in the foreground while hosting a room.</li>
+        <li>Make sure Local Network permission is allowed when iOS asks.</li>
+        <li>Share the optional room code only if people see more than one nearby room.</li>
+        <li>Use Freeze Joins or Rotate Code if you need to limit new participants.</li>
+      </ul>
+
+      <h3>Participants</h3>
+      <ul>
+        <li>Stay physically near the host or active group.</li>
+        <li>Allow Local Network access when prompted.</li>
+        <li>Use the host code only if more than one nearby room appears.</li>
+        <li>If the room does not appear, tap Refresh and ask the host to keep the app open.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li>If nearby rooms do not appear, confirm both devices are on the same local environment and the host app is still active in the foreground.</li>
+        <li>If joining fails, double-check the short code. Hosts can rotate the code at any time.</li>
+        <li>If voting or reactions seem delayed, stay closer to the host cluster and keep the app active.</li>
+        <li>If a participant has been muted or banned, the host must remove that moderation action before the participant can resume activity.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Safety and moderation</h2>
+      <p>
+        MyVox intentionally limits interaction surfaces. There is no public chat, no participant handles, and no negative reaction system in the current release. Hosts can mute or ban room members and can temporarily freeze joins to stabilize a session.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Related links</h2>
+      <p>
+        <a href="../privacy/">Privacy Policy</a><br>
+        <a href="../">Documentation Home</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>

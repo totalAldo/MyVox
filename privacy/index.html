@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyVox Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f2f7fb;
+      --surface: rgba(255, 255, 255, 0.92);
+      --text: #183242;
+      --muted: #557081;
+      --accent: #178b7a;
+      --border: rgba(24, 50, 66, 0.1);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(23, 139, 122, 0.14), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(26, 120, 200, 0.12), transparent 26%),
+        var(--bg);
+    }
+
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      margin-bottom: 18px;
+      box-shadow: 0 18px 40px rgba(24, 50, 66, 0.08);
+      backdrop-filter: blur(16px);
+    }
+
+    h1, h2 {
+      margin-top: 0;
+    }
+
+    p, li {
+      line-height: 1.68;
+      color: var(--muted);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(23, 139, 122, 0.12);
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .note {
+      border-left: 4px solid var(--accent);
+      padding-left: 14px;
+      margin-top: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="panel">
+      <span class="tag">Privacy Policy</span>
+      <h1>MyVox Privacy Policy</h1>
+      <p>Effective date: April 1, 2026</p>
+      <p>
+        MyVox is built to support nearby live participation with as little personal data as possible. The current release does not require account creation, does not provide public profiles, and does not include participant chat.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Information MyVox uses</h2>
+      <p>The current release uses limited session information needed to make nearby participation work:</p>
+      <ul>
+        <li>Room-scoped anonymous member identifiers generated on the device.</li>
+        <li>Locally generated device signing keys used for message integrity and room admission.</li>
+        <li>Nearby session activity such as votes, positive reactions, moderation state, and connection health metrics needed to maintain the room.</li>
+      </ul>
+      <p>
+        This information is used only to run the active room session and keep nearby participants in sync.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Information MyVox does not require</h2>
+      <ul>
+        <li>No account registration</li>
+        <li>No name, phone number, or email requirement inside the app</li>
+        <li>No precise location collection</li>
+        <li>No contact list access</li>
+        <li>No advertising identifier use</li>
+        <li>No in-app chat or public social profile data</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Nearby networking</h2>
+      <p>
+        MyVox uses local network access to discover nearby rooms and exchange room messages among nearby devices. This is why iOS asks for Local Network permission. In the current release, room participation is designed around nearby connectivity rather than a personal cloud account.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Tracking and data sharing</h2>
+      <p>
+        MyVox does not track users across apps or websites for advertising purposes. MyVox does not sell personal information.
+      </p>
+      <p>
+        The current release is designed to minimize developer-side data collection. If a future version adds hosted recovery or backbone services, this policy should be updated before that version is released.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Children's privacy</h2>
+      <p>
+        MyVox is not designed to collect personal information from children. Because the current release does not require accounts or public profiles, personal data exposure is intentionally minimized.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Contact</h2>
+      <p>
+        Privacy contact: <a href="mailto:myvox@totalaldo.com">myvox@totalaldo.com</a><br>
+        Support page: <a href="../support/">MyVox Support</a><br>
+        Documentation home: <a href="../">MyVox Docs</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
